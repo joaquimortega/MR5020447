@@ -1,0 +1,9 @@
+# K. `Intro`
+1. **(1).** `σ = volume.toSphere` on the unit sphere of `ℂ² = ℝ⁴`, `μ = σ/σ(S)`. Moments: `∫|x₀|^{2j}|x₁|^{2l}dμ = j!l!/(j+l+1)!`: integrate `|x₀|^{2j}|x₁|^{2l}e^{-|x|²}` over `ℂ²` in two ways: product (`∫_ℂ|z|^{2j}e^{-|z|²}dm = πj!`; library `lintegral_comp_norm_sub_sq`, in `AnalysisToolkit.Complex.Polar`, or Mathlib `Complex.integral_rpow_mul_exp_neg_rpow`), and polar coordinates (`Measure.measurePreserving_homeomorphUnitSphereProd`): `∫_0^∞r^{2(j+l)+3}e^{-r²}dr ∫_S = ((j+l+1)!/2)∫_S`. The case `j = l = 0` gives `σ(S) = 2π²`. Cross terms `x₀^ix̄₀^jx₁^{k-i}x̄₁^{k-j}`, `i ≠ j`: invariance of `σ` under `(x₀,x₁) ↦ (e^{iθ}x₀,x₁)` (a linear isometry), or the same Gaussian computation, where the integral over `x₀` vanishes. With `j+l = k`: `(k+1)j!(k-j)!/(k+1)! = 1/C(k,j)`; then `polyNorm_sq_eq_sum`. The PDF quotes Rudin, Prop. 1.4.4.
+2. `map_stereoProj`: library `map_sphereOfComplex_eq_normSphereMeasure` (`AnalysisToolkit.Sphere.Euclidean.Plane`) and `stereoProj ∘ sphereOfComplex = id`. The distance `d` of the paper is half of the euclidean distance of `𝕊²`: `dist_sphereOfComplex` in the library.
+3. `polyNorm_sq_eq_integral_sphere`: 2 and `integral_map` (`stereoProj` is measurable, the density continuous).
+Not formalized: Section 1.1 (survey).
+
+## Implementation notes
+- Item 1: a single private lemma (`integral_monomialC2_toSphere`) computes `∫x₀^ax̄₀^bx₁^cx̄₁^ddσ` for `a+c = b+d = n` by the Gaussian integral in two ways, `integral_monomialC2_mul_exp` (product) and `integral_monomialC2_mul_exp_eq_toSphere` (polar coordinates). The cross terms are the case `a ≠ b`, where the integral over `x₀` vanishes; the invariance of `σ` is not used. The moments in the plane come from Tau Ceti (`TauCeti.integral_fun_sq_norm_mul_pow_mul_conj_pow`).
+- `ℂ²` is identified with `ℂ × ℂ` by the private isometry `pairIso`, to apply Fubini.

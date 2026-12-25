@@ -1,0 +1,363 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml (v0.4): repo-root metadata for this formalization project.
+
+version: "v0.4"
+
+project:
+  name: "Multiple sampling and interpolation in a space of polynomials (Cruz, Massaneda, Ortega-Cerdà 2026)"
+  description: >-
+    A Lean 4 / Mathlib / Tau Ceti formalization of C. A. Cruz, X. Massaneda, J. Ortega-Cerdà, "Multiple sampling
+    and interpolation in a space of polynomials", J. Fourier Anal. Appl. 32 (2026), 20 (MR5020447).
+
+    Proved here: all the numbered results of the paper: necessary conditions and sufficient conditions, in terms
+    of discs of radius about the square root of m/k, for arrays with multiplicities to be sampling or
+    interpolating for the polynomials of degree at most k; the incompatibility of both properties for
+    multiplicities that tend to infinity; the Final Remark on zero arrays. There is no literature hypothesis.
+
+    Not formalized: the survey in Section 1.1 and the comments on the Fock space as a limit.
+
+    Techniques. The proofs follow the paper. The local estimates come from explicit bounds of incomplete beta
+    functions, uniform in the multiplicity. The sufficient condition for interpolation glues local solutions with
+    cut-off functions and corrects them with Hörmander's estimates for the d-bar equation (from the library
+    AnalysisToolkit), on the plane without the points of the array; the weight of the paper is replaced by one that
+    is subharmonic. The incompatibility uses a common point of three discs of a covering, and the
+    angles at that point.
+
+    The formalization was directed by one of the authors of the paper. NOTEBOOK.md records the corrections,
+    departures and simplifications; a corrected version of the paper is
+    fixed/multiple_sampling_fixed.pdf.
+  authors:
+    - "Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic), multi-agent run in Claude Code"
+    - "Joaquim Ortega-Cerdà (direction)"
+  responsible_maintainers:
+    - "Joaquim Ortega-Cerdà"
+  license: "Apache-2.0"
+
+repository:
+  role: "substantive-development"
+
+sources:
+  - title: "Multiple sampling and interpolation in a space of polynomials"
+    authors: ["Carlos A. Cruz", "Xavier Massaneda", "Joaquim Ortega-Cerdà"]
+    id: "doi:10.1007/s00041-025-10228-w"
+    type: "article"
+    location: "Sections 1-5 and Appendix"
+    relationship: "formalizes"
+    note: >-
+      The published PDF is authoritative except for the errors recorded in NOTEBOOK.md.
+    author_endorsement: "participated"
+
+related_formalizations:
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+    note: "Lake dependency (commit b1f62893)."
+  - id: "https://github.com/joaquimortega/MR4895872"
+    relationship: "builds-on"
+    note: "Lemmas on the inner product of the space of polynomials are copied from it (MultSampling/Space.lean)."
+  - id: "https://github.com/joaquimortega/MR3887776"
+    relationship: "builds-on"
+    note: "MultSampling/EntireGrowth.lean is copied from it."
+
+classification:
+  arxiv: ["math.CV", "math.CA"]
+  msc2020: ["30E05", "30C10", "42C15", "46E22"]
+
+status:
+  scope: >-
+    All the numbered results of the paper, for large k as in the hypotheses of the paper and for all k under the
+    necessary condition on the sum of the multiplicities, and the Final Remark. No sorry and no literature
+    hypothesis.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "MultSampling.polyInner_eq_sum"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyNorm_sq_eq_sum"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyInner_self"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyNorm_eq_zero_iff"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyNorm_one"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.integrable_density"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.continuous_density"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyInner_basisPoly"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyInner_reprKernel"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.eval_reprKernel_eq_sum"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.one_add_norm_mobius_sq"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.chordalDist_sq_eq_mobius"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.mobius_mobius"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.chordalDist_mobius"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.measurePreserving_mobius"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.natDegree_translate_le"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.eval_translate"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.density_translate"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.translate_translate"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyInner_translate"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyNorm_translate"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyInner_translate_right"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.density_le"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma10"
+      file: "MultSampling/Space.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.incBeta_eq_sum"
+      file: "MultSampling/Beta.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.incBeta_anti"
+      file: "MultSampling/Beta.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma8"
+      file: "MultSampling/Beta.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.localNormSq_zero_eq_sum"
+      file: "MultSampling/Beta.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.localNormSq_translate_one"
+      file: "MultSampling/Beta.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.ddbar_log_one_add_norm_sq"
+      file: "MultSampling/Laplacian.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.ddbar_comp_mobius"
+      file: "MultSampling/Laplacian.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.ddbar_log_one_add_norm_mobius_sq"
+      file: "MultSampling/Laplacian.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma7"
+      file: "MultSampling/Laplacian.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.norm_dbar_chordalDist"
+      file: "MultSampling/Laplacian.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma14"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma14_remark"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma15"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma16_a"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma16_b"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma9_a"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma9_b"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.antitoneOn_binomSum"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma17"
+      file: "MultSampling/Appendix.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma11"
+      file: "MultSampling/Local.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma11_zero"
+      file: "MultSampling/Local.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.localNormSq_le_add"
+      file: "MultSampling/Local.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.lemma12"
+      file: "MultSampling/Local.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.HasOverlapLE.sum_mult_div_le"
+      file: "MultSampling/Sampling.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.proposition13"
+      file: "MultSampling/Sampling.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem4_a"
+      file: "MultSampling/Sampling.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem4_b"
+      file: "MultSampling/Sampling.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem6"
+      file: "MultSampling/Sampling.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem3_a"
+      file: "MultSampling/Necessity.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_interpolatesAt"
+      file: "MultSampling/Dbar/Sufficiency.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem3_b"
+      file: "MultSampling/Dbar/Sufficiency.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_triple"
+      file: "MultSampling/Covering.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_deep_pair"
+      file: "MultSampling/Covering.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.corollary5"
+      file: "MultSampling/Incompatibility.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.finalRemark"
+      file: "MultSampling/Incompatibility.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.IsZeroArray.sum_mult_le"
+      file: "MultSampling/Incompatibility.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.not_isZeroArray"
+      file: "MultSampling/Incompatibility.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.isVanishing_iff"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.quotNorm_sq"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.remark1_sampling"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.remark1_interpolation"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.SamplesAt.lt_sum_mult"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.InterpolatesAt.sum_mult_le"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_isInterpolating_sum_mult_eq"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_isInterpolating_and_isSampling"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_interpolatesAt_of_sum_le"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.exists_samplesAt_of_lt_sum"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.isInterpolating_iff"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.isSampling_iff"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem3_b_all"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem6_all"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.interpolatesAt_interpConst"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.theorem3_a_interpConst"
+      file: "MultSampling/Levels.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.integral_norm_homogenize_sq"
+      file: "MultSampling/Intro.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.map_stereoProj"
+      file: "MultSampling/Intro.lean"
+      sorry_count: 0
+    - declaration: "MultSampling.polyNorm_sq_eq_integral_sphere"
+      file: "MultSampling/Intro.lean"
+      sorry_count: 0
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-opus-5-6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        One coordinator session: design, definitions, statements, proof documents, merging, the corrected paper.
+        Three independent referee agents reviewed definitions, statements and proof documents before the
+        implementation. Seven implementers worked at the same time, each on its own files, with a
+        memory-capped build wrapper; a script checked that no reviewed statement changed. Two agents that had not
+        written the proofs made the quality pass (blueprint/QUALITY_PASS.md).
+      cost:
+        wall_time: "about an hour and a quarter"
+        spend_usd: "subscription-based usage"
+        hardware: "API-only; Lean builds on one Linux workstation"
+      prompting_notes: >-
+        Guides for implementers and reviewers (blueprint/GUIDE_*.md); statements frozen after review.
+    - method: "agent"
+      models: ["claude-sonnet-5-6"]
+      framework: "Claude Code"
+      tool_setup: "Implementers: proofs of the reviewed scaffold from the proof documents."
+      cost:
+        wall_time: "included above"
+        spend_usd: "subscription-based usage"
+        hardware: "API-only"
+  spend_usd: "subscription-based usage"
+
+fidelity:
+  divergences: >-
+    The definitions ask for constants for all the levels k. The hypotheses of Theorems 3(b) and 6 are only on large
+    k, so the theorems are proved for large k, and for all k under the necessary condition on the sum of
+    the multiplicities. Remark 2 is corrected (the bound for interpolation is k + 1). The weight in the proof of
+    Theorem 3(b) is another one, because the printed weight is not subharmonic. NOTEBOOK.md has the details.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Independent Claude Opus 5.6 referee agents (reviews/rv1–rv3)"
+  notes: >-
+    The definitions, the statements and the proof documents were reviewed before the implementation. The main
+    statements are checked by lake comparator against the self-contained MultSamplingChallenge.lean.
+
+alignment:
+  namespace: "MultSampling"
+  note: "Definitions: MultSampling/Defs.lean. Correspondence with the paper: README.md."
+
+acknowledgements: >-
+  Mathlib; Tau Ceti (TauCetiProject); leanprover/comparator; the formalization.yaml schema of the
+  mathlib-initiative.

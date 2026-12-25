@@ -1,0 +1,91 @@
+Resolving dependencies
+Building MultSamplingChallenge
+⚠ [18399/18401] Replayed MultSamplingChallenge
+warning: MultSamplingChallenge.lean:229:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:235:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:240:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:245:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:249:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:253:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:257:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:261:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:266:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:271:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:276:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:282:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:287:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:292:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:296:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:301:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:307:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:311:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:317:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:322:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:327:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:332:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:337:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:342:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:371:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:377:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:382:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:388:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:396:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:422:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:429:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:436:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:443:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:450:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:457:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:463:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:473:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:478:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:505:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:512:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:580:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:585:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:592:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:597:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:603:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:630:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:636:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:642:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:650:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:679:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:684:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:690:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:694:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:699:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:726:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:735:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:765:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:798:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:805:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:811:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:816:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:886:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:897:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:902:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:930:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:935:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:940:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:948:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:956:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:962:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:967:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:972:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:978:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:985:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:993:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:999:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:1004:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:1011:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:1018:8: declaration uses `sorry`
+warning: MultSamplingChallenge.lean:1023:8: declaration uses `sorry`
+Build completed successfully (18401 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, MultSampling.polyInner_eq_sum, MultSampling.polyNorm_sq_eq_sum, MultSampling.polyInner_self, MultSampling.polyNorm_eq_zero_iff, MultSampling.polyNorm_one, MultSampling.integrable_density, MultSampling.continuous_density, MultSampling.polyInner_basisPoly, MultSampling.polyInner_reprKernel, MultSampling.eval_reprKernel_eq_sum, MultSampling.one_add_norm_mobius_sq, MultSampling.chordalDist_sq_eq_mobius, MultSampling.mobius_mobius, MultSampling.chordalDist_mobius, MultSampling.measurePreserving_mobius, MultSampling.natDegree_translate_le, MultSampling.eval_translate, MultSampling.density_translate, MultSampling.translate_translate, MultSampling.polyInner_translate, MultSampling.polyNorm_translate, MultSampling.polyInner_translate_right, MultSampling.density_le, MultSampling.lemma10, MultSampling.incBeta_eq_sum, MultSampling.incBeta_anti, MultSampling.lemma8, MultSampling.localNormSq_zero_eq_sum, MultSampling.localNormSq_translate_one, MultSampling.ddbar_log_one_add_norm_sq, MultSampling.ddbar_comp_mobius, MultSampling.ddbar_log_one_add_norm_mobius_sq, MultSampling.lemma7, MultSampling.norm_dbar_chordalDist, MultSampling.lemma14, MultSampling.lemma14_remark, MultSampling.lemma15, MultSampling.lemma16_a, MultSampling.lemma16_b, MultSampling.lemma9_a, MultSampling.lemma9_b, MultSampling.antitoneOn_binomSum, MultSampling.lemma17, MultSampling.lemma11, MultSampling.lemma11_zero, MultSampling.localNormSq_le_add, MultSampling.lemma12, MultSampling.HasOverlapLE.sum_mult_div_le, MultSampling.proposition13, MultSampling.theorem4_a, MultSampling.theorem4_b, MultSampling.theorem6, MultSampling.theorem3_a, MultSampling.exists_interpolatesAt, MultSampling.theorem3_b, MultSampling.exists_triple, MultSampling.exists_deep_pair, MultSampling.corollary5, MultSampling.finalRemark, MultSampling.IsZeroArray.sum_mult_le, MultSampling.not_isZeroArray, MultSampling.isVanishing_iff, MultSampling.quotNorm_sq, MultSampling.remark1_sampling, MultSampling.remark1_interpolation, MultSampling.SamplesAt.lt_sum_mult, MultSampling.InterpolatesAt.sum_mult_le, MultSampling.exists_isInterpolating_sum_mult_eq, MultSampling.exists_isInterpolating_and_isSampling, MultSampling.exists_interpolatesAt_of_sum_le, MultSampling.exists_samplesAt_of_lt_sum, MultSampling.isInterpolating_iff, MultSampling.isSampling_iff, MultSampling.theorem3_b_all, MultSampling.theorem6_all, MultSampling.interpolatesAt_interpConst, MultSampling.theorem3_a_interpConst, MultSampling.integral_norm_homogenize_sq, MultSampling.map_stereoProj, MultSampling.polyNorm_sq_eq_integral_sphere, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from MultSamplingChallenge
+Building MultSamplingSolution
+Build completed successfully (20590 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, MultSampling.polyInner_eq_sum, MultSampling.polyNorm_sq_eq_sum, MultSampling.polyInner_self, MultSampling.polyNorm_eq_zero_iff, MultSampling.polyNorm_one, MultSampling.integrable_density, MultSampling.continuous_density, MultSampling.polyInner_basisPoly, MultSampling.polyInner_reprKernel, MultSampling.eval_reprKernel_eq_sum, MultSampling.one_add_norm_mobius_sq, MultSampling.chordalDist_sq_eq_mobius, MultSampling.mobius_mobius, MultSampling.chordalDist_mobius, MultSampling.measurePreserving_mobius, MultSampling.natDegree_translate_le, MultSampling.eval_translate, MultSampling.density_translate, MultSampling.translate_translate, MultSampling.polyInner_translate, MultSampling.polyNorm_translate, MultSampling.polyInner_translate_right, MultSampling.density_le, MultSampling.lemma10, MultSampling.incBeta_eq_sum, MultSampling.incBeta_anti, MultSampling.lemma8, MultSampling.localNormSq_zero_eq_sum, MultSampling.localNormSq_translate_one, MultSampling.ddbar_log_one_add_norm_sq, MultSampling.ddbar_comp_mobius, MultSampling.ddbar_log_one_add_norm_mobius_sq, MultSampling.lemma7, MultSampling.norm_dbar_chordalDist, MultSampling.lemma14, MultSampling.lemma14_remark, MultSampling.lemma15, MultSampling.lemma16_a, MultSampling.lemma16_b, MultSampling.lemma9_a, MultSampling.lemma9_b, MultSampling.antitoneOn_binomSum, MultSampling.lemma17, MultSampling.lemma11, MultSampling.lemma11_zero, MultSampling.localNormSq_le_add, MultSampling.lemma12, MultSampling.HasOverlapLE.sum_mult_div_le, MultSampling.proposition13, MultSampling.theorem4_a, MultSampling.theorem4_b, MultSampling.theorem6, MultSampling.theorem3_a, MultSampling.exists_interpolatesAt, MultSampling.theorem3_b, MultSampling.exists_triple, MultSampling.exists_deep_pair, MultSampling.corollary5, MultSampling.finalRemark, MultSampling.IsZeroArray.sum_mult_le, MultSampling.not_isZeroArray, MultSampling.isVanishing_iff, MultSampling.quotNorm_sq, MultSampling.remark1_sampling, MultSampling.remark1_interpolation, MultSampling.SamplesAt.lt_sum_mult, MultSampling.InterpolatesAt.sum_mult_le, MultSampling.exists_isInterpolating_sum_mult_eq, MultSampling.exists_isInterpolating_and_isSampling, MultSampling.exists_interpolatesAt_of_sum_le, MultSampling.exists_samplesAt_of_lt_sum, MultSampling.isInterpolating_iff, MultSampling.isSampling_iff, MultSampling.theorem3_b_all, MultSampling.theorem6_all, MultSampling.interpolatesAt_interpConst, MultSampling.theorem3_a_interpConst, MultSampling.integral_norm_homogenize_sq, MultSampling.map_stereoProj, MultSampling.polyNorm_sq_eq_integral_sphere, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from MultSamplingSolution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
